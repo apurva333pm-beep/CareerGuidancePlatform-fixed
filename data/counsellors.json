@@ -1,0 +1,56 @@
+[
+  {
+    "id": "1",
+    "name": "Dr. Sarah Chen",
+    "avatar": "/assets/counsellor-1.jpg",
+    "speciality": "Technology Careers",
+    "rating": 4.9,
+    "bio": "15+ years helping students navigate tech careers. Former Google recruiter with expertise in software engineering and data science paths.",
+    "availability": "Available this week"
+  },
+  {
+    "id": "2",
+    "name": "Michael Rodriguez",
+    "avatar": "/assets/counsellor-2.jpg",
+    "speciality": "Creative Industries",
+    "rating": 4.8,
+    "bio": "Creative director turned career counsellor. Specializes in UX/UI design, marketing, and creative problem-solving careers.",
+    "availability": "Available tomorrow"
+  },
+  {
+    "id": "3",
+    "name": "Dr. Emily Johnson",
+    "avatar": "/assets/counsellor-3.jpg",
+    "speciality": "Business & Finance",
+    "rating": 4.9,
+    "bio": "MBA from Wharton with 20 years in consulting. Expert in business strategy, finance, and entrepreneurship career paths.",
+    "availability": "Available next week"
+  },
+  {
+    "id": "4",
+    "name": "David Park",
+    "avatar": "/assets/counsellor-4.jpg",
+    "speciality": "Healthcare & Science",
+    "rating": 4.7,
+    "bio": "Former medical researcher turned career coach. Guides students through healthcare, biotech, and scientific research careers.",
+    "availability": "Available this week"
+  },
+  {
+    "id": "5",
+    "name": "Lisa Thompson",
+    "avatar": "/assets/counsellor-5.jpg",
+    "speciality": "Education & Non-Profit",
+    "rating": 4.8,
+    "bio": "Dedicated to helping students find meaningful careers in education, social work, and non-profit sectors.",
+    "availability": "Available today"
+  },
+  {
+    "id": "6",
+    "name": "James Wilson",
+    "avatar": "/assets/counsellor-6.jpg",
+    "speciality": "Engineering & Manufacturing",
+    "rating": 4.6,
+    "bio": "Mechanical engineer with extensive industry experience. Specializes in traditional engineering and manufacturing career guidance.",
+    "availability": "Available next week"
+  }
+]

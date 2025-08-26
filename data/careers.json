@@ -1,0 +1,320 @@
+[
+  {
+    "slug": "software-engineer",
+    "title": "Software Engineer",
+    "summary": "Design, develop, and maintain software applications and systems.",
+    "starterSalaryRange": "$70,000 - $120,000",
+    "outlookTag": "Excellent",
+    "difficulty": "Medium",
+    "keySkills": ["Programming", "Problem Solving", "Algorithm Design", "Testing"],
+    "skillMatch": 95,
+    "roadmap": {
+      "phases": [
+        {
+          "title": "Foundation (3-6 months)",
+          "milestones": [
+            "Learn programming fundamentals",
+            "Master one programming language",
+            "Understand data structures and algorithms"
+          ],
+          "resources": [
+            "Codecademy",
+            "freeCodeCamp",
+            "LeetCode"
+          ]
+        },
+        {
+          "title": "Intermediate (6-12 months)",
+          "milestones": [
+            "Build personal projects",
+            "Learn version control (Git)",
+            "Understand databases and APIs"
+          ],
+          "resources": [
+            "GitHub",
+            "Stack Overflow",
+            "YouTube tutorials"
+          ]
+        },
+        {
+          "title": "Advanced (1-2 years)",
+          "milestones": [
+            "Contribute to open source",
+            "Learn frameworks and libraries",
+            "Build portfolio website"
+          ],
+          "resources": [
+            "Open source projects",
+            "Technical blogs",
+            "Coding bootcamps"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "data-scientist",
+    "title": "Data Scientist",
+    "summary": "Analyze complex data to help organizations make better decisions.",
+    "starterSalaryRange": "$80,000 - $130,000",
+    "outlookTag": "Excellent",
+    "difficulty": "Hard",
+    "keySkills": ["Statistics", "Python/R", "Machine Learning", "Data Visualization"],
+    "skillMatch": 88,
+    "roadmap": {
+      "phases": [
+        {
+          "title": "Foundation (6-9 months)",
+          "milestones": [
+            "Learn statistics and probability",
+            "Master Python or R",
+            "Understand data manipulation"
+          ],
+          "resources": [
+            "Coursera Data Science courses",
+            "Kaggle Learn",
+            "Python for Data Analysis book"
+          ]
+        },
+        {
+          "title": "Intermediate (9-18 months)",
+          "milestones": [
+            "Learn machine learning algorithms",
+            "Practice on real datasets",
+            "Master data visualization tools"
+          ],
+          "resources": [
+            "Scikit-learn documentation",
+            "Kaggle competitions",
+            "Tableau/Power BI training"
+          ]
+        },
+        {
+          "title": "Advanced (1.5-3 years)",
+          "milestones": [
+            "Specialize in a domain",
+            "Learn deep learning",
+            "Build end-to-end ML projects"
+          ],
+          "resources": [
+            "TensorFlow/PyTorch tutorials",
+            "Industry conferences",
+            "Research papers"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ux-designer",
+    "title": "UX Designer",
+    "summary": "Create intuitive and engaging user experiences for digital products.",
+    "starterSalaryRange": "$60,000 - $100,000",
+    "outlookTag": "Very Good",
+    "difficulty": "Medium",
+    "keySkills": ["Design Thinking", "Prototyping", "User Research", "Visual Design"],
+    "skillMatch": 92,
+    "roadmap": {
+      "phases": [
+        {
+          "title": "Foundation (3-6 months)",
+          "milestones": [
+            "Learn design principles",
+            "Master design tools (Figma, Sketch)",
+            "Understand user-centered design"
+          ],
+          "resources": [
+            "Google UX Design Certificate",
+            "Figma Academy",
+            "Don Norman's books"
+          ]
+        },
+        {
+          "title": "Intermediate (6-12 months)",
+          "milestones": [
+            "Conduct user research",
+            "Create wireframes and prototypes",
+            "Build design portfolio"
+          ],
+          "resources": [
+            "UserTesting.com",
+            "InVision tutorials",
+            "Dribbble for inspiration"
+          ]
+        },
+        {
+          "title": "Advanced (1-2 years)",
+          "milestones": [
+            "Lead design projects",
+            "Collaborate with developers",
+            "Specialize in a platform/industry"
+          ],
+          "resources": [
+            "Design conferences",
+            "Medium design articles",
+            "Mentorship programs"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "digital-marketer",
+    "title": "Digital Marketing Specialist",
+    "summary": "Develop and execute online marketing strategies to reach target audiences.",
+    "starterSalaryRange": "$45,000 - $80,000",
+    "outlookTag": "Very Good",
+    "difficulty": "Easy",
+    "keySkills": ["Content Marketing", "SEO/SEM", "Social Media", "Analytics"],
+    "skillMatch": 85,
+    "roadmap": {
+      "phases": [
+        {
+          "title": "Foundation (2-4 months)",
+          "milestones": [
+            "Learn digital marketing fundamentals",
+            "Understand SEO basics",
+            "Get familiar with social media platforms"
+          ],
+          "resources": [
+            "Google Digital Marketing Course",
+            "HubSpot Academy",
+            "Moz SEO guide"
+          ]
+        },
+        {
+          "title": "Intermediate (4-8 months)",
+          "milestones": [
+            "Master Google Ads and Facebook Ads",
+            "Learn content creation",
+            "Understand analytics and reporting"
+          ],
+          "resources": [
+            "Google Ads certification",
+            "Facebook Blueprint",
+            "Google Analytics Academy"
+          ]
+        },
+        {
+          "title": "Advanced (8-18 months)",
+          "milestones": [
+            "Develop integrated campaigns",
+            "Specialize in a channel or industry",
+            "Lead marketing teams"
+          ],
+          "resources": [
+            "Marketing conferences",
+            "Industry newsletters",
+            "Advanced certifications"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "product-manager",
+    "title": "Product Manager",
+    "summary": "Guide product development from conception to launch and beyond.",
+    "starterSalaryRange": "$85,000 - $140,000",
+    "outlookTag": "Excellent",
+    "difficulty": "Hard",
+    "keySkills": ["Strategy", "Analysis", "Communication", "Leadership"],
+    "skillMatch": 78,
+    "roadmap": {
+      "phases": [
+        {
+          "title": "Foundation (6-9 months)",
+          "milestones": [
+            "Learn product management frameworks",
+            "Understand user research methods",
+            "Study successful products"
+          ],
+          "resources": [
+            "Product Management courses",
+            "\"Inspired\" by Marty Cagan",
+            "Product Hunt"
+          ]
+        },
+        {
+          "title": "Intermediate (9-18 months)",
+          "milestones": [
+            "Practice roadmap creation",
+            "Learn agile methodologies",
+            "Develop analytical skills"
+          ],
+          "resources": [
+            "Scrum certification",
+            "SQL for Product Managers",
+            "Case study practice"
+          ]
+        },
+        {
+          "title": "Advanced (1.5-3 years)",
+          "milestones": [
+            "Lead cross-functional teams",
+            "Drive product strategy",
+            "Mentor junior PMs"
+          ],
+          "resources": [
+            "Product conferences",
+            "Executive courses",
+            "Industry networks"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cybersecurity-analyst",
+    "title": "Cybersecurity Analyst",
+    "summary": "Protect organizations from cyber threats and security breaches.",
+    "starterSalaryRange": "$65,000 - $110,000",
+    "outlookTag": "Excellent",
+    "difficulty": "Hard",
+    "keySkills": ["Network Security", "Incident Response", "Risk Assessment", "Compliance"],
+    "skillMatch": 82,
+    "roadmap": {
+      "phases": [
+        {
+          "title": "Foundation (6-12 months)",
+          "milestones": [
+            "Learn networking fundamentals",
+            "Understand security principles",
+            "Get basic certifications"
+          ],
+          "resources": [
+            "CompTIA Security+",
+            "Cybrary courses",
+            "SANS training"
+          ]
+        },
+        {
+          "title": "Intermediate (1-2 years)",
+          "milestones": [
+            "Specialize in a security domain",
+            "Gain hands-on experience",
+            "Pursue advanced certifications"
+          ],
+          "resources": [
+            "CISSP certification",
+            "Virtual labs",
+            "Bug bounty programs"
+          ]
+        },
+        {
+          "title": "Advanced (2-4 years)",
+          "milestones": [
+            "Lead security initiatives",
+            "Develop security strategies",
+            "Become a security expert"
+          ],
+          "resources": [
+            "Security conferences",
+            "Advanced certifications",
+            "Research publications"
+          ]
+        }
+      ]
+    }
+  }
+]
